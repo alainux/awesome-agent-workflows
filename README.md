@@ -30,6 +30,7 @@ Opinionated ways to make coding agents plan, decompose, execute, review, and lea
 - [Pilotfish](https://github.com/Nanako0129/pilotfish) - A coding-agent workflow that separates planning and decision-making from bulk execution, with independent model contexts verifying plans and results.
 - [Superpowers](https://github.com/obra/superpowers) - A composable software-development methodology covering design, planning, subagent execution, testing, debugging, review, and delivery.
 - [Task Master](https://github.com/eyaltoledano/claude-task-master) - AI-assisted task decomposition and dependency tracking that feeds executable next steps to coding agents.
+- [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - Skill kit for Claude Code, Cursor and Codex that runs substantial work as plan, execute, then verify with tests and formal checks before completion.
 
 ## Orchestration Frameworks
 
