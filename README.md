@@ -62,6 +62,7 @@ Tools for running several coding agents or agent sessions in parallel while keep
 - [Nimbalyst](https://github.com/Nimbalyst/nimbalyst) - A desktop workspace for parallel coding-agent sessions in isolated worktrees with centralized change review.
 - [Omnigent](https://github.com/omnigent-ai/omnigent) - A meta-harness for coordinating Claude Code, Codex, Cursor, Pi, and custom agents with parallel subagents, policies, sandboxing, and shared sessions.
 - [Orca](https://github.com/stablyai/orca) - An environment for operating a fleet of parallel coding agents across worktrees and remote machines.
+- [ProPR](https://github.com/integry/propr) - Self-hosted agent scheduler that runs coding agents in parallel with separate Docker containers and Git worktrees and tracks work as labeled GitHub issues and reviewable pull requests.
 - [Ruflo](https://github.com/ruvnet/ruflo) - A coding-agent orchestration platform with swarm topologies, specialized roles, MCP tools, shared memory, hooks, and workflow plugins.
 
 ## Visual Workflow Builders
