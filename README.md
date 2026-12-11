@@ -106,6 +106,7 @@ Practical material on delegation, routing, handoffs, evaluator loops, context en
 ## Related Lists
 
 - [Awesome Agent Orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) - A focused list of tools that coordinate multiple coding agents.
+- [Awesome Multi-Agent IDEs](https://github.com/Ghosts/awesome-multi-agent-ides) - IDEs and workspaces for running several coding agents at once.
 - [Awesome Multi-Agent Orchestrators](https://github.com/Agent-Analytics/awesome-multi-agent-orchestrators) - A neighboring catalog of multi-agent orchestration frameworks, platforms, and infrastructure.
 
 ## Curation
