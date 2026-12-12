@@ -53,6 +53,7 @@ SDKs and runtimes for building applications that route, delegate, hand off, para
 
 Tools for running several coding agents or agent sessions in parallel while keeping their work isolated and observable.
 
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - An open-source (Apache-2.0) self-hosted control plane that runs agent runtimes such as Hermes and OpenClaw on Kubernetes, giving a team Slack, Teams, Telegram, Discord and email access to agents while recording every conversation, tool call, log and cost.
 - [Agent Orchestrator](https://github.com/Untrivial-ai/agent-orchestrator) - An agent IDE that runs coding agents in isolated sessions and coordinates implementation, CI, review, repair, and merge loops.
 - [Agor](https://github.com/preset-io/agor) - A self-hosted multiplayer web workspace for Claude Code, Codex, Gemini, and other coding agents, with isolated git branches, persistent teammates, MCP control, shared sessions, and per-prompt cost tracking.
 - [AWS CLI Agent Orchestrator](https://github.com/awslabs/cli-agent-orchestrator) - A supervisor-worker system for coordinating coding agents in isolated terminal sessions with assignment, messaging, and scheduled flows.
