@@ -130,4 +130,3 @@ _Last reviewed: September 3, 2026._
 ## License
 
 [CC0-1.0](LICENSE).
-
